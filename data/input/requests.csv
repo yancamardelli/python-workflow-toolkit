@@ -1,0 +1,5 @@
+request_id,request_type,status,owner
+1001,user_registration,approved,operations
+1002,data_update,pending,business_team
+1003,access_review,rejected,security
+1004,process_validation,approved,automation_team

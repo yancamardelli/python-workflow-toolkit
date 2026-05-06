@@ -1,0 +1,19 @@
+[94m[22:50:30] INFO[0m  Workflow started: Process Automation Demo
+[94m[22:50:30] INFO[0m  Step 1/4
+[94m[22:50:30] INFO[0m  Starting task: Extract requests
+[94m[22:50:30] INFO[0m  Reading input data.
+[92m[22:50:31] OK[0m    Finished task: Extract requests (0.80s)
+[94m[22:50:31] INFO[0m  Step 2/4
+[94m[22:50:31] INFO[0m  Starting task: Validate requests
+[94m[22:50:31] INFO[0m  Checking request status.
+[92m[22:50:32] OK[0m    Finished task: Validate requests (0.80s)
+[94m[22:50:32] INFO[0m  Step 3/4
+[94m[22:50:32] INFO[0m  Starting task: Process requests
+[94m[22:50:32] INFO[0m  Applying automation rules.
+[92m[22:50:33] OK[0m    Finished task: Process requests (0.80s)
+[94m[22:50:33] INFO[0m  Step 4/4
+[94m[22:50:33] INFO[0m  Starting task: Export results
+[94m[22:50:33] INFO[0m  Writing processed output.
+[92m[22:50:34] OK[0m    Finished task: Export results (0.80s)
+[92m[22:50:34] OK[0m    Workflow finished: 4/4 tasks completed in 3.20s
+[92m[22:50:34] OK[0m    Execution summary exported to /mnt/data/python-workflow-toolkit/data/output/workflow_summary.json
